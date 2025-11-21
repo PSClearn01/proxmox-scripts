@@ -1,0 +1,25 @@
+Agent powering down. Goodbye!                                                                                                   │
+│                                                                                                                                  │
+│  Interaction Summary                                                                                                             │
+│  Session ID:                 5ec6039d-c50f-4f42-a9c7-00d64ae71fcc                                                                │
+│  Tool Calls:                 51 ( ✓ 51 x 0 )                                                                                     │
+│  Success Rate:               100.0%                                                                                              │
+│  User Agreement:             100.0% (51 reviewed)                                                                                │
+│  Code Changes:               +1140 -76                                                                                           │
+│                                                                                                                                  │
+│  Performance                                                                                                                     │
+│  Wall Time:                  1h 43m 7s                                                                                           │
+│  Agent Active:               15m                                                                                                 │
+│    » API Time:               9m 19s (62.1%)                                                                                      │
+│    » Tool Time:              5m 41s (37.9%)                                                                                      │
+│                                                                                                                                  │
+│                                                                                                                                  │
+│  Model Usage                  Reqs   Input Tokens  Output Tokens                                                                 │
+│  ───────────────────────────────────────────────────────────────                                                                 │
+│  gemini-2.5-flash-lite          13         30,659          1,391                                                                 │
+│  gemini-2.5-pro                 46      1,439,397         28,005                                                                 │
+│  gemini-2.5-flash               33        831,610          8,729                                                                 │
+│                                                                                                                                  │
+│  Savings Highlight: 1,330,406 (57.8%) of input tokens were served from the cache, reducing costs.                                │
+│                                                                                                                                  │
+│  » Tip: For a full token breakdown, run `/stats model`.
